@@ -44,7 +44,7 @@ All services use **H2 in-memory databases** for development and testing purposes
 - Screenshots: See /screenshots/ folder.
 
 ## Submission
-- GitHub Repo: https://github.com/Hanan-Haseem
+- GitHub Repo: https://github.com/Hanan-Haseem/SmartTravelSystem
 - Postman JSON attached.
 - Screenshots of successful flow/errors.
 
